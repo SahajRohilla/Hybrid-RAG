@@ -1,0 +1,12 @@
+streamlit
+wikipedia-api 
+nltk 
+sentence-transformers 
+faiss-cpu 
+rank-bm25 
+transformers 
+rouge-score 
+bert-score 
+scikit-learn 
+langchain
+langchain-text-splitters
