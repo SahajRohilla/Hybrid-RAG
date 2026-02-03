@@ -1,602 +1,602 @@
 [
   {
     "question_id": 0,
-    "question": "What is the term for products that are embedded with processors, sensors, software and connectivity that allow data to be exchanged between the product and its data to be exchanged between the product and its environment, manufacturer, operator/user, and other products and systems?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Smart_object",
+    "question": "What is model compression?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Model_compression",
     "category": "factual"
   },
   {
     "question_id": 1,
-    "question": "What is a form of spatial anti-aliasing developed by Nvidia?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Deep_Learning_Anti-Aliasing",
+    "question": "Conditional random fields (CRFs) are a class of statistical modeling methods often applied in pattern recognition and machine learning and used for structured prediction. Whereas a classifier predicts a label for a single sample without considering \"neighbouring\" samples, a CRF can take context into account. To do so, the predictions are modelled as a graphical model, which represents the presence of dependencies between the predictions.",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Conditional_random_field",
     "category": "factual"
   },
   {
     "question_id": 2,
-    "question": "What is a histogram of oriented displacements?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Histogram_of_oriented_displacements",
+    "question": "How many volumes of The Cambridge World History is the history of the world in nine books published by Cambridge University Press in 2015?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/The_Cambridge_World_History",
     "category": "factual"
   },
   {
     "question_id": 3,
-    "question": "What are cognitive computing technologies based on?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Cognitive_computing",
+    "question": "In what year was IBM founded?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Uncertain_data",
     "category": "factual"
   },
   {
     "question_id": 4,
-    "question": "What is epistemic modal logic concerned with?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Epistemic_modal_logic",
-    "category": "factual"
-  },
-  {
-    "question_id": 5,
-    "question": "What is Operational Artificial Intelligence, or Operational AI, a type of intelligent system designed for real-world applications, particularly at commercial scale?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Operational_artificial_intelligence",
-    "category": "factual"
-  },
-  {
-    "question_id": 6,
-    "question": "What is a form of \"test-time compute\", where additional computational resources are used during inference?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Feedback_neural_network",
-    "category": "factual"
-  },
-  {
-    "question_id": 7,
-    "question": "What are lists of projects which release at least some of their software under open-source licenses and are related to artificial intelligence projects?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Lists_of_open-source_artificial_intelligence_software",
-    "category": "factual"
-  },
-  {
-    "question_id": 8,
-    "question": "What type of programming languages can be used to develop AI applications?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/List_of_programming_languages_for_artificial_intelligence",
-    "category": "factual"
-  },
-  {
-    "question_id": 9,
-    "question": "What heuristic was inspired by the Bak\u2013Sneppen model of self-organized criticality from the field of statistical physics?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Extremal_optimization",
-    "category": "factual"
-  },
-  {
-    "question_id": 10,
-    "question": "What is schema-agnosticism?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Schema-agnostic_databases",
-    "category": "factual"
-  },
-  {
-    "question_id": 11,
-    "question": "A hierarchical control system (HCS) is a form of control system in which a set of devices and governing software is arranged in a hierarchical tree. When the links in the tree are implemented by a computer network, then that hierarchical control system is also a form of what?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Hierarchical_control_system",
-    "category": "factual"
-  },
-  {
-    "question_id": 12,
-    "question": "What is an economic and military competition between two or more states to develop and deploy advanced AI technologies and lethal autonomous weapons systems?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Artificial_intelligence_arms_race",
-    "category": "factual"
-  },
-  {
-    "question_id": 13,
-    "question": "What is the science and technology of embodied autonomous neural systems?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Neurorobotics",
-    "category": "factual"
-  },
-  {
-    "question_id": 14,
-    "question": "What is the purpose of BI?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Behavior_informatics",
-    "category": "factual"
-  },
-  {
-    "question_id": 15,
-    "question": "How does an agent choose actions according to the principle of rationality?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Knowledge_level",
-    "category": "factual"
-  },
-  {
-    "question_id": 16,
-    "question": "What is a deceptive marketing tactic that consists of promoting a product or a service by overstating the role of artificial intelligence (AI) and the integration of it?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/AI_washing",
-    "category": "factual"
-  },
-  {
-    "question_id": 17,
-    "question": "Artificial intimacy is a form of human-AI interaction in which an individual will form social connections, emotional bonds, or intimate relationships with various forms of artificial intelligence, including chatbots, virtual assistants, and other artificial entities.",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Artificial_intimacy",
-    "category": "factual"
-  },
-  {
-    "question_id": 18,
-    "question": "What is knowledge-based configuration?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Knowledge-based_configuration",
-    "category": "factual"
-  },
-  {
-    "question_id": 19,
-    "question": "What was the first AI program to address commonsense knowledge?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Commonsense_knowledge_(artificial_intelligence)",
-    "category": "factual"
-  },
-  {
-    "question_id": 20,
-    "question": "What is the ultimate aim of Autonomic Computing?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Autonomic_networking",
-    "category": "factual"
-  },
-  {
-    "question_id": 21,
-    "question": "What is AI in education often abbreviated as?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Artificial_intelligence_in_education",
-    "category": "factual"
-  },
-  {
-    "question_id": 22,
-    "question": "What is the history of AI Overviews?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/AI_Overviews",
-    "category": "factual"
-  },
-  {
-    "question_id": 23,
-    "question": "What is a measure of the dynamical activity of a system's microscopic trajectories under non-equilibrium conditions?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Frenesy_(physics)",
-    "category": "factual"
-  },
-  {
-    "question_id": 24,
-    "question": "What award did Lenat receive in 1977?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Automated_Mathematician",
-    "category": "factual"
-  },
-  {
-    "question_id": 25,
-    "question": "What are some examples of AI applications that have been used in intelligence?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Progress_in_artificial_intelligence",
-    "category": "factual"
-  },
-  {
-    "question_id": 26,
-    "question": "What is the main bottleneck for terrestrial AI infrastructure?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Space-based_data_center",
-    "category": "factual"
-  },
-  {
-    "question_id": 27,
-    "question": "What did Alan Turing establish as a benchmark for telling the difference between human and computerized intelligence was devoid of visual influences?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Virtual_intelligence",
-    "category": "factual"
-  },
-  {
-    "question_id": 28,
-    "question": "What is information space analysis a deterministic method, enhanced by machine intelligence, for locating and assessing resources for team-centric efforts?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Information_space_analysis",
-    "category": "factual"
-  },
-  {
-    "question_id": 29,
-    "question": "What is the goal of Deep Learning Super Sampling (DLSS)?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Deep_Learning_Super_Sampling",
-    "category": "factual"
-  },
-  {
-    "question_id": 30,
-    "question": "What is the prefix \"wet\" used for?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Wetware_(brain)",
-    "category": "factual"
-  },
-  {
-    "question_id": 31,
-    "question": "What is the definition of human-computer interaction?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Human-AI_interaction",
-    "category": "factual"
-  },
-  {
-    "question_id": 32,
-    "question": "What is Coherent Extrapolated Volition?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Coherent_extrapolated_volition",
-    "category": "factual"
-  },
-  {
-    "question_id": 33,
-    "question": "What was the name of the chess program that was developed by programmers working at the RCA Systems Programming division in the late 1960s?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/CHAOS_(chess)",
-    "category": "factual"
-  },
-  {
-    "question_id": 34,
-    "question": "What is the study of mathematical models of strategic interactions?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Game_theory",
-    "category": "factual"
-  },
-  {
-    "question_id": 35,
-    "question": "What is the purpose of an AI data center?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/AI_data_center",
-    "category": "factual"
-  },
-  {
-    "question_id": 36,
-    "question": "What is the name of the technique used in some missile systems to extend range and improve target engagement effectiveness, usually in beyond-visual range scenarios?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Missile_lofting",
-    "category": "factual"
-  },
-  {
-    "question_id": 37,
-    "question": "What is a graphical representation of the reduction of problems (or goals) to conjunctions and disjunctions of subproblems (or subgoals) of subproblems?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/And\u2013or_tree",
-    "category": "factual"
-  },
-  {
-    "question_id": 38,
-    "question": "In what field is an argumentation framework a way to deal with contentious information and draw conclusions from it using formalized arguments?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Argumentation_framework",
-    "category": "factual"
-  },
-  {
-    "question_id": 39,
-    "question": "What is the title of Hello World: How to Be Human in the Age of the Machine?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Hello_World:_How_to_be_Human_in_the_Age_of_the_Machine",
-    "category": "factual"
-  },
-  {
-    "question_id": 40,
-    "question": "What are the major sub-domains of Intelligent control?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Intelligent_control",
-    "category": "factual"
-  },
-  {
-    "question_id": 41,
     "question": "What is SUPS (for Synaptic Updates Per Second) or formerly CUPS (Connections Updates Per Second)?",
     "ground_truth_url": "https://en.wikipedia.org/wiki/SUPS",
     "category": "factual"
   },
   {
+    "question_id": 5,
+    "question": "What is a basic example of a quantum state tomography?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Machine_learning_in_physics",
+    "category": "factual"
+  },
+  {
+    "question_id": 6,
+    "question": "What is Concurrent MetateM a multi-agent language in which each agent is programmed using a set of (augmented) temporal logic specifications of the behaviour it should exhibit?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Concurrent_MetateM",
+    "category": "factual"
+  },
+  {
+    "question_id": 7,
+    "question": "What is the name of the family of convolutional neural network architectures designed for image classification, object detection, and other computer vision tasks?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/MobileNet",
+    "category": "factual"
+  },
+  {
+    "question_id": 8,
+    "question": "Automated decision-making (ADM) is the use of data, machines and algorithms to make decisions in a range of contexts, including public administration, business, health, education, law, employment, transport, media and entertainment, with varying degrees of human oversight or intervention?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Automated_decision-making",
+    "category": "factual"
+  },
+  {
+    "question_id": 9,
+    "question": "What is Multi-task learning (MTL) a subfield of machine learning in which multiple learning tasks are solved at the same time, while exploiting commonalities and differences across tasks?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Multi-task_learning",
+    "category": "factual"
+  },
+  {
+    "question_id": 10,
+    "question": "What is a branch of physics that studies the fundamental principles governing living systems?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Physics_of_Life",
+    "category": "factual"
+  },
+  {
+    "question_id": 11,
+    "question": "What language is Flux written in?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Flux_(machine-learning_framework)",
+    "category": "factual"
+  },
+  {
+    "question_id": 12,
+    "question": "What is an overfitted model?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Overfitting",
+    "category": "factual"
+  },
+  {
+    "question_id": 13,
+    "question": "What is the term for a field of computer science that studies systems of finite collections of formal grammars generating a formal language?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Grammar_systems_theory",
+    "category": "factual"
+  },
+  {
+    "question_id": 14,
+    "question": "What are some examples of AI applications that have been used in intelligence?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Progress_in_artificial_intelligence",
+    "category": "factual"
+  },
+  {
+    "question_id": 15,
+    "question": "What is LLM-as-a-Judge a family of techniques in natural language processing in which large language models (LLMs) are used as automated evaluators of texts or other model outputs?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/LLM-as-a-Judge",
+    "category": "factual"
+  },
+  {
+    "question_id": 16,
+    "question": "What does AI textbooks define as an entity that perceives its environment, takes actions autonomously to achieve goals, and may improve its performance through machine learning or by acquiring knowledge?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Intelligent_agent",
+    "category": "factual"
+  },
+  {
+    "question_id": 17,
+    "question": "In machine learning, what determines the importance of each component in a sequence relative to the other components in that sequence?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Attention_(machine_learning)",
+    "category": "factual"
+  },
+  {
+    "question_id": 18,
+    "question": "When was the concept of an intelligent database put forward as a system that manages information (rather than data) in a way that appears natural to users and which goes beyond simple record keeping?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Intelligent_database",
+    "category": "factual"
+  },
+  {
+    "question_id": 19,
+    "question": "The ugly duckling theorem is an argument showing that classification is not really possible without what?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Ugly_duckling_theorem",
+    "category": "factual"
+  },
+  {
+    "question_id": 20,
+    "question": "In data analysis, what is anomaly detection generally understood to be the identification of rare items, events or observations which deviate significantly from the majority of the data and do not conform to a well defined notion of normal behavior?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Anomaly_detection",
+    "category": "factual"
+  },
+  {
+    "question_id": 21,
+    "question": "What is a learnable function class?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Learnable_function_class",
+    "category": "factual"
+  },
+  {
+    "question_id": 22,
+    "question": "What is the origin of AIOps?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/AIOps",
+    "category": "factual"
+  },
+  {
+    "question_id": 23,
+    "question": "What is knowledge-based configuration?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Knowledge-based_configuration",
+    "category": "factual"
+  },
+  {
+    "question_id": 24,
+    "question": "What is the most significant cause of long-term disability in the United States?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Physical_therapy_for_stroke_rehabilitation",
+    "category": "factual"
+  },
+  {
+    "question_id": 25,
+    "question": "What is the process that determines how long an observer has to wait before the new phase or self-organized structure appears?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Nucleation",
+    "category": "factual"
+  },
+  {
+    "question_id": 26,
+    "question": "How many years after the first model was released was Claude Opus 4.5 released?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Claude_(language_model)",
+    "category": "factual"
+  },
+  {
+    "question_id": 27,
+    "question": "What is purged cross-validation used for?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Purged_cross-validation",
+    "category": "factual"
+  },
+  {
+    "question_id": 28,
+    "question": "What was the first \"computer model of a sense of humor\" suggested by Suslov as early as 1992?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Computational_humor",
+    "category": "factual"
+  },
+  {
+    "question_id": 29,
+    "question": "How many ways to construct magic squares have been discovered over the millennia?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Constructions_of_magic_squares",
+    "category": "factual"
+  },
+  {
+    "question_id": 30,
+    "question": "What does artificial intelligence in physical therapy refer to?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Artificial_intelligence_in_physical_therapy",
+    "category": "factual"
+  },
+  {
+    "question_id": 31,
+    "question": "What is the geological time scale?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/History_of_Earth",
+    "category": "factual"
+  },
+  {
+    "question_id": 32,
+    "question": "Granular computing is an emerging computing paradigm of information processing that concerns the processing of complex information entities called \"information granules\", which arise in the process of data abstraction and derivation of knowledge from information or data?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Granular_computing",
+    "category": "factual"
+  },
+  {
+    "question_id": 33,
+    "question": "What is the purpose of the U.S. Tech Force?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/United_States_Tech_Force",
+    "category": "factual"
+  },
+  {
+    "question_id": 34,
+    "question": "What is the environmental impact of artificial intelligence (AI) data centers?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Environmental_impact_of_artificial_intelligence",
+    "category": "factual"
+  },
+  {
+    "question_id": 35,
+    "question": "What is the name of the artificial intelligence system created by Stephen Thaler?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/DABUS",
+    "category": "factual"
+  },
+  {
+    "question_id": 36,
+    "question": "What is the name of the modern imaging technique that allows the examination of real-time microscopic and histological features inside the body?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Confocal_endoscopy",
+    "category": "factual"
+  },
+  {
+    "question_id": 37,
+    "question": "What is the name of the algorithmic technique most commonly used for decision making and prediction, and also widely deployed in game theory and algorithm design?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Multiplicative_weight_update_method",
+    "category": "factual"
+  },
+  {
+    "question_id": 38,
+    "question": "What is the name of the personal assistant device developed by tech startup Rabbit Inc and co-designed by Teenage Engineering?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Rabbit_r1",
+    "category": "factual"
+  },
+  {
+    "question_id": 39,
+    "question": "What is an abstract data type?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Glossary_of_computer_science",
+    "category": "factual"
+  },
+  {
+    "question_id": 40,
+    "question": "What is a graph-based approximate nearest neighbor search technique used in many vector databases?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Hierarchical_navigable_small_world",
+    "category": "factual"
+  },
+  {
+    "question_id": 41,
+    "question": "Artificial intimacy is a form of human-AI interaction in which an individual will form social connections, emotional bonds, or intimate relationships with various forms of artificial intelligence, including chatbots, virtual assistants, and other artificial entities.",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Artificial_intimacy",
+    "category": "factual"
+  },
+  {
     "question_id": 42,
-    "question": "What is the purpose of the Artificial Inventor Project?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Artificial_Inventor_Project",
+    "question": "In what year did the Peace of Westphalia end?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/International_relations_(1648\u20131814)",
     "category": "factual"
   },
   {
     "question_id": 43,
-    "question": "Ameca is a robotic humanoid created in what year?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Ameca_(robot)",
+    "question": "What is the main task in preference learning?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Preference_learning",
     "category": "factual"
   },
   {
     "question_id": 44,
-    "question": "What is the term for artificial intelligence that implements a limited part of the mind, or, as narrow AI, artificial narrow intelligence (ANI), is focused on one narrow task?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Weak_artificial_intelligence",
+    "question": "What is a non-negative objective measure of the capability of system E displaystyle E?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Functional_information",
     "category": "factual"
   },
   {
     "question_id": 45,
-    "question": "What is the purpose of Personality Computing?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Personality_computing",
+    "question": "For more flexible models, what will tend to be greater variance to the model fit each time we take a set of samples to create a new training data set?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Bias\u2013variance_tradeoff",
     "category": "factual"
   },
   {
     "question_id": 46,
-    "question": "What type of logic is STIT logic?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/STIT_logic",
+    "question": "What is the acronym for A* search?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
     "category": "factual"
   },
   {
     "question_id": 47,
-    "question": "What type of artificial intelligence is a hypothetical type of artificial intelligence that would match or surpass human capabilities across virtually all cognitive tasks?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Artificial_general_intelligence",
+    "question": "Biospeleology, also known as cave biology, is a branch of biology dedicated to the study of organisms that live in caves and are collectively referred to as what?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Biospeleology",
     "category": "factual"
   },
   {
     "question_id": 48,
-    "question": "What did Anna Becker study in school?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Anna_Becker",
+    "question": "What is the Rademacher complexity of a set A  R m displaystyle Asubseteq mathbb R m ?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Rademacher_complexity",
     "category": "factual"
   },
   {
     "question_id": 49,
-    "question": "What is the term for artificial neural network (ANN) based expert systems where the ANN generates inferencing rules e.g., fuzzy-multi layer perceptron where linguistic and natural form of inputs are used?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Connectionist_expert_system",
+    "question": "What is labeled data?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Labeled_data",
     "category": "factual"
   },
   {
     "question_id": 50,
-    "question": "What is the term for the process in which early artificial general intelligence (AGI) systems rewrite their own computer code, causing an intelligence explosion resulting from enhancing their own capabilities and intellectual capacity, theoretically resulting in superintelligence?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Recursive_self-improvement",
+    "question": "What are the major sub-domains of Intelligent control?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Intelligent_control",
     "category": "factual"
   },
   {
     "question_id": 51,
-    "question": "A pedagogical agent can be assigned different roles in the learning environment, such as tutor or co-learner, depending on the desired what?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Pedagogical_agent",
+    "question": "How many years after Is This What We Want? was released was Is This What We Want? released?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Is_This_What_We_Want?",
     "category": "factual"
   },
   {
     "question_id": 52,
-    "question": "What city is Wadhwani AI based in?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Wadhwani_Institute_for_Artificial_Intelligence",
+    "question": "What is excretion primarily carried out by the lungs, kidneys, and skin?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Excretion",
     "category": "factual"
   },
   {
     "question_id": 53,
-    "question": "What is the term for a computer program that reasons and uses a knowledge base to solve complex problems?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Knowledge-based_systems",
+    "question": "What is the title of Hello World: How to Be Human in the Age of the Machine?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Hello_World:_How_to_be_Human_in_the_Age_of_the_Machine",
     "category": "factual"
   },
   {
     "question_id": 54,
-    "question": "What is the term for artificial intelligence reaching the top-level of decision-making when confronted with the most complex challenging situations?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Artificial_wisdom",
-    "category": "factual"
-  },
-  {
-    "question_id": 55,
-    "question": "What is the impact of artificial intelligence on workers?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Workplace_impact_of_artificial_intelligence",
-    "category": "factual"
-  },
-  {
-    "question_id": 56,
-    "question": "What did Popper call the 'logic of the situation'?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Principle_of_rationality",
-    "category": "factual"
-  },
-  {
-    "question_id": 57,
-    "question": "What is a computer science concept that has been widely applied in behavior-based robotics as a method of action selection for intelligent agents?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Winner-take-all_in_action_selection",
-    "category": "factual"
-  },
-  {
-    "question_id": 58,
-    "question": "What are the potential targets of AI?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Artificial_intelligence_and_elections",
-    "category": "factual"
-  },
-  {
-    "question_id": 59,
-    "question": "What are AI-complete and AI-hard in the field of AI?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/AI-complete",
-    "category": "factual"
-  },
-  {
-    "question_id": 60,
-    "question": "What year was LPA* first described by Sven Koenig and Maxim Likhachev?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Lifelong_Planning_A*",
-    "category": "factual"
-  },
-  {
-    "question_id": 61,
-    "question": "What is a political and media phenomenon in which public figures falsely claim that factual reporting is missing information, \"fake news,\" or artificially generated in order to avoid accountability for their action?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Liar's_dividend",
-    "category": "factual"
-  },
-  {
-    "question_id": 62,
-    "question": "What is the term for the mathematical method of assigning a prior probability to a given observation?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Algorithmic_probability",
-    "category": "factual"
-  },
-  {
-    "question_id": 63,
-    "question": "What is an agentic browser?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/AI_browser",
-    "category": "factual"
-  },
-  {
-    "question_id": 64,
-    "question": "What is the scientific study of matter, its fundamental constituents, its motion and behavior through space and time, and the related entities of energy and force?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Physics",
-    "category": "factual"
-  },
-  {
-    "question_id": 65,
-    "question": "What are wetware computers composed of?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Wetware_computer",
-    "category": "factual"
-  },
-  {
-    "question_id": 66,
-    "question": "What is a logical framework dealing with knowledge and information change?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Dynamic_epistemic_logic",
-    "category": "factual"
-  },
-  {
-    "question_id": 67,
-    "question": "What does AI-assisted software development use to augment the software development life cycle?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/AI-assisted_software_development",
-    "category": "factual"
-  },
-  {
-    "question_id": 68,
-    "question": "What is agentive logic?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Agentive_logic",
-    "category": "factual"
-  },
-  {
-    "question_id": 69,
-    "question": "What is a learnable function?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Learnable_function",
-    "category": "factual"
-  },
-  {
-    "question_id": 70,
-    "question": "What is the process of solving new problems based on the solutions of similar past problems?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Case-based_reasoning",
-    "category": "factual"
-  },
-  {
-    "question_id": 71,
-    "question": "What does cognitive philology aim to foster communication between literary, textual, philological disciplines on the one hand and researches across the whole range of the cognitive, evolutionary, ecological and human sciences on the other?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Cognitive_philology",
-    "category": "factual"
-  },
-  {
-    "question_id": 72,
-    "question": "What caused the 2024\u20132026 global memory supply shortage?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/2024\u20132026_global_memory_supply_shortage",
-    "category": "factual"
-  },
-  {
-    "question_id": 73,
-    "question": "What is the name of the project that was a public-private partnership to develop an artificial intelligence assisted, air quality monitoring system and was qualified for use on the Space Shuttle?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/NASA_AI_Assisted-Air_Quality_Monitoring_Project",
-    "category": "factual"
-  },
-  {
-    "question_id": 74,
-    "question": "Who published a report on the formal investigation into student applications at St. George's Hospital Medical School?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Medical_School_Admissions:_Report_of_a_formal_investigation_into_St._George's_Hospital_Medical_School_(1988)",
-    "category": "factual"
-  },
-  {
-    "question_id": 75,
-    "question": "What is the field of AI safety focused on?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/AI_safety",
-    "category": "factual"
-  },
-  {
-    "question_id": 76,
-    "question": "What is the term for software and hardware with cognitive abilities similar to those of the animal or human brain?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Artificial_brain",
-    "category": "factual"
-  },
-  {
-    "question_id": 77,
-    "question": "What does non-human refer to?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Non-human",
-    "category": "factual"
-  },
-  {
-    "question_id": 78,
-    "question": "What is the attribution of human-like feelings, mental states, and behavioral characteristics to artificial intelligence systems?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/AI_anthropomorphism",
-    "category": "factual"
-  },
-  {
-    "question_id": 79,
-    "question": "What is an example of an embodied agent?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Embodied_agent",
-    "category": "factual"
-  },
-  {
-    "question_id": 80,
-    "question": "What does the situated approach build agents that are designed to behave effectively successfully in their environment?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Situated_approach_(artificial_intelligence)",
-    "category": "factual"
-  },
-  {
-    "question_id": 81,
     "question": "What causes mode collapse in generative models?",
     "ground_truth_url": "https://en.wikipedia.org/wiki/Mode_collapse",
     "category": "factual"
   },
   {
-    "question_id": 82,
-    "question": "What is the name of the emoji that has one large star surrounded by smaller stars?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Sparkles_emoji",
+    "question_id": 55,
+    "question": "What method approximates the optimal importance sampling estimator by repeating two phases: Draw a sample from a probability distribution and Minimize the cross-entropy between this distribution and a target distribution to produce a better sample in the next iteration?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Cross-entropy_method",
     "category": "factual"
   },
   {
-    "question_id": 83,
-    "question": "What does moral outsourcing refer to placing responsibility for ethical decision-making on to external entities?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Moral_outsourcing",
+    "question_id": 56,
+    "question": "What is an economic impact analysis (EIA)?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Economic_impact_analysis",
     "category": "factual"
   },
   {
-    "question_id": 84,
-    "question": "The Atominstitute is an Austrian University research facility with its own inhouse nuclear reactor located in Vienna. The institute most known member is 2022 Nobel laureate Anton Zeilinger. Additional to the academic activities, the inspectors of the International Atomic Energy Agency (IAEA), headquartered nearby in Vienna, use the reactor for training and education, before being sent to deployments sites worldwide. These nuclear facilities include those in warzones like the Nuclear program of Iran, and nuclear power stations in what country?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Atominstitute",
+    "question_id": 57,
+    "question": "What is pediatric endocrinology?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Pediatric_endocrinology",
     "category": "factual"
   },
   {
-    "question_id": 85,
-    "question": "What is an empirical scaling law that describes how neural network performance changes as key factors are scaled up or down?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Neural_scaling_law",
+    "question_id": 58,
+    "question": "What is sociology of philosophy or philosophical sociology?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Sociology_of_philosophy",
     "category": "factual"
   },
   {
-    "question_id": 86,
-    "question": "What is the name of the language that POP-11 is mainly used for research and teaching in artificial intelligence?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/POP-11",
+    "question_id": 59,
+    "question": "What is a general class of variational quantum states parameterized in terms of an artificial neural network?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Neural_network_quantum_states",
     "category": "factual"
   },
   {
-    "question_id": 87,
-    "question": "What is the name of the journal that publishes research in the field of artificial intelligence?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/List_of_artificial_intelligence_journals",
+    "question_id": 60,
+    "question": "What did Edwin T. Jaynes think probability could be considered as an alternative and an extension of logic for rational reasoning with incomplete and uncertain information?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Bayesian_programming",
     "category": "factual"
   },
   {
-    "question_id": 88,
-    "question": "Who coined the concept Personoid?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Personoid",
+    "question_id": 61,
+    "question": "What is Operational Artificial Intelligence, or Operational AI, a type of intelligent system designed for real-world applications, particularly at commercial scale?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Operational_artificial_intelligence",
     "category": "factual"
   },
   {
-    "question_id": 89,
-    "question": "What are the three main approaches to developing BPA?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Business_process_automation",
+    "question_id": 62,
+    "question": "What is a parameter that can be set in order to define any configurable part of a model's learning process?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Hyperparameter_(machine_learning)",
     "category": "factual"
   },
   {
-    "question_id": 90,
-    "question": "What is an example of an AI system being aligned?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/AI_alignment",
+    "question_id": 63,
+    "question": "What is universal brotherhood?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Universal_brotherhood",
     "category": "factual"
   },
   {
-    "question_id": 91,
-    "question": "What is the process of automating the tasks of applying machine learning to real-world problems?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Automated_machine_learning",
+    "question_id": 64,
+    "question": "In Euclidean geometry, linear separability is a property of two sets of points. This is most easily visualized in two dimensions (the Euclidean plane) by thinking of one set of points as being colored blue and the other set of points as being colored red. These two sets are linearly separable if there exists at least one line in the plane with all of the blue points on one side of the line and all of the red points on the other side. This idea immediately generalizes to higher-dimensional Euclidean spaces if the line is replaced by a",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Linear_separability",
     "category": "factual"
   },
   {
-    "question_id": 92,
-    "question": "What is the name of the company that uses artificial intelligence (AI) to understand taste and cultural correlations?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Qloo",
+    "question_id": 65,
+    "question": "What is an emphasis on disenfranchised, the oppressed, the poor, the nonconformists, and otherwise marginal groups?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/People's_history",
     "category": "factual"
   },
   {
-    "question_id": 93,
+    "question_id": 66,
+    "question": "What is a linear predictor function?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Linear_predictor_function",
+    "category": "factual"
+  },
+  {
+    "question_id": 67,
+    "question": "What is a socially assistive robot?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Socially_assistive_robot",
+    "category": "factual"
+  },
+  {
+    "question_id": 68,
+    "question": "What is a preprocessing step in supervised machine learning and statistical modeling?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Feature_engineering",
+    "category": "factual"
+  },
+  {
+    "question_id": 69,
+    "question": "What is the inductive bias of a learning algorithm?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Inductive_bias",
+    "category": "factual"
+  },
+  {
+    "question_id": 70,
+    "question": "How many states have never declared independence throughout their formations?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Timeline_of_national_independence",
+    "category": "factual"
+  },
+  {
+    "question_id": 71,
+    "question": "What is the term for the non-nutritional usage of human breast milk (HBM) as a medicine or therapy to cure diseases?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Breastmilk_medicine",
+    "category": "factual"
+  },
+  {
+    "question_id": 72,
+    "question": "Pruning is a data compression technique in machine learning and search algorithms that reduces the size of decision trees by removing sections of the tree that are non-critical and redundant to classify instances. What is one of the questions that arises in a decision tree algorithm?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Decision_tree_pruning",
+    "category": "factual"
+  },
+  {
+    "question_id": 73,
     "question": "What does character computing aims at providing a holistic psychologically driven model of human behavior?",
     "ground_truth_url": "https://en.wikipedia.org/wiki/Character_computing",
     "category": "factual"
   },
   {
+    "question_id": 74,
+    "question": "What is MLOps or ML Ops a paradigm that aims to deploy and maintain machine learning models in production reliably and efficiently?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/MLOps",
+    "category": "factual"
+  },
+  {
+    "question_id": 75,
+    "question": "Freedom Rising: Human Empowerment and the Quest for Emancipation was published in what year?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Freedom_Rising",
+    "category": "factual"
+  },
+  {
+    "question_id": 76,
+    "question": "What is knowledge graph embedding?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Knowledge_graph_embedding",
+    "category": "factual"
+  },
+  {
+    "question_id": 77,
+    "question": "What is the subject of Resisting AI: An Anti-Fascist Approach to Artificial Intelligence?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Resisting_AI",
+    "category": "factual"
+  },
+  {
+    "question_id": 78,
+    "question": "What is the name of the technology that employs latest findings in neuroscience?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Brain_technology",
+    "category": "factual"
+  },
+  {
+    "question_id": 79,
+    "question": "What year was the World History Association founded?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/World_History_Association",
+    "category": "factual"
+  },
+  {
+    "question_id": 80,
+    "question": "Which branch of physics is typically concerned with everyday conditions: speeds are much lower than the speed of light, sizes are much greater than that of atoms, and energies are relatively small?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Modern_physics",
+    "category": "factual"
+  },
+  {
+    "question_id": 81,
+    "question": "What is the term for the method of searching associative networks?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Spreading_activation",
+    "category": "factual"
+  },
+  {
+    "question_id": 82,
+    "question": "Who is the founding president of International Solomon University?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Alexander_Y._Tetelbaum",
+    "category": "factual"
+  },
+  {
+    "question_id": 83,
+    "question": "What is Most Favored Nation Drug Pricing a policy advanced during the first and second Trump administrations in which drug prices in the United States are tied to foreign drug prices?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Most_Favored_Nation_Drug_Pricing",
+    "category": "factual"
+  },
+  {
+    "question_id": 84,
+    "question": "What are the core reasoning problems for DLs?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Description_logic",
+    "category": "factual"
+  },
+  {
+    "question_id": 85,
+    "question": "A pedagogical agent can be assigned different roles in the learning environment, such as tutor or co-learner, depending on the desired what?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Pedagogical_agent",
+    "category": "factual"
+  },
+  {
+    "question_id": 86,
+    "question": "What is schema-agnosticism?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Schema-agnostic_databases",
+    "category": "factual"
+  },
+  {
+    "question_id": 87,
+    "question": "What language was A Little History of the World originally written in?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/A_Little_History_of_the_World",
+    "category": "factual"
+  },
+  {
+    "question_id": 88,
+    "question": "Cross-validation is often used in settings where the goal is prediction, and one wants to estimate how accurately a predictive model will perform in practice.",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Cross-validation_(statistics)",
+    "category": "factual"
+  },
+  {
+    "question_id": 89,
+    "question": "How is expectation propagation different from other Bayesian approximation approaches?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Expectation_propagation",
+    "category": "factual"
+  },
+  {
+    "question_id": 90,
+    "question": "What is the term for the interlinking of biological components that resembles the fingers of two hands being locked together?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Interdigitation",
+    "category": "factual"
+  },
+  {
+    "question_id": 91,
+    "question": "What is the learning rate in machine learning and statistics?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Learning_rate",
+    "category": "factual"
+  },
+  {
+    "question_id": 92,
+    "question": "Machine learning techniques are mostly designed to work on specific problem sets, under the assumption that the training and test data are generated from the same statistical distribution (IID)?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Adversarial_machine_learning",
+    "category": "factual"
+  },
+  {
+    "question_id": 93,
+    "question": "What is neuro-symbolic AI?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Neuro-symbolic_AI",
+    "category": "factual"
+  },
+  {
     "question_id": 94,
-    "question": "What is the name of the company that developed Galaxy AI?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Galaxy_AI",
+    "question": "What is the term for a set of techniques that allow a system to automatically discover the representations needed for feature detection or classification from raw data?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Feature_learning",
     "category": "factual"
   },
   {
     "question_id": 95,
-    "question": "Biohybrid systems refer to the integration of biological materials, such as cells or tissues, with artificial components, including electronics or mechanical structure. This combination uses the capabilities of living organisms alongside the precision of man-made technology, enabling the performance of tasks that neither biology nor machines could of tasks that neither biology nor machines could achieve independently.",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Biohybrid_system",
+    "question": "What is the period from about 500 CE to about 1450 or 1500 CE?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Post-classical_history",
     "category": "factual"
   },
   {
     "question_id": 96,
-    "question": "In space physics, an electrostatic solitary wave (ESW) is a type of electromagnetic soliton occurring during short time scales (when compared to the general time scales of variations in the average electric field) in plasma. When a rapid change occurs in the electric field in a direction parallel to the orientation of the magnetic field, and this the orientation of the magnetic field, and this perturbation is caused by a unipolar or dipolar electric potential, it is classified as what?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Electrostatic_solitary_wave",
+    "question": "Probability matching is a decision strategy in which predictions of class membership are proportional to what?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Probability_matching",
     "category": "factual"
   },
   {
     "question_id": 97,
-    "question": "What are automated medical scribes?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Automated_medical_scribe",
+    "question": "What does Musicians' Medicine deal with physical and mental issues suffered by musicians ('Musicians' illnesses')?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Musicians'_Medicine",
     "category": "factual"
   },
   {
     "question_id": 98,
-    "question": "What is the GOLOG programming language based on?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/GOLOG",
+    "question": "How many areas of mathematics are there?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Mathematics",
     "category": "factual"
   },
   {
     "question_id": 99,
-    "question": "What is the process of achieving a goal by overcoming obstacles, a frequent part of most activities?",
-    "ground_truth_url": "https://en.wikipedia.org/wiki/Problem_solving",
+    "question": "What is the term for artificial intelligence reaching the top-level of decision-making when confronted with the most complex challenging situations?",
+    "ground_truth_url": "https://en.wikipedia.org/wiki/Artificial_wisdom",
     "category": "factual"
   }
 ]

@@ -1,6 +1,6 @@
 {
-  "MRR": 0.94,
-  "Average_F1": 0.22930712168852363,
+  "MRR": 0.9383333333333332,
+  "Average_F1": 0.22429333102838075,
   "Recall@K": 0.99,
-  "Average_Response_Time_sec": 3.3842716073989867
+  "Average_Response_Time_sec": 3.38
 }
