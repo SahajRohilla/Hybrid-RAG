@@ -158,7 +158,7 @@ def load_generator():
     Cached to avoid repeated loading.
     """
     return pipeline(
-        "text2text-generation",
+        "text-generation",
         model="google/flan-t5-base",
         max_length=256
     )

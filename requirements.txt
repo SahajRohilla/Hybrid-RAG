@@ -10,3 +10,4 @@ bert-score
 scikit-learn 
 langchain
 langchain-text-splitters
+ipywidgets
