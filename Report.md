@@ -4,21 +4,7 @@
 The Hybrid RAG system is designed to provide accurate and context-aware answers by combining the strengths of dense semantic retrieval and sparse keyword-based retrieval.
 
 ### Architecture Diagram
-```mermaid
-graph TD
-    A[User Query] --> B(Hybrid Retrieval)
-    B --> C{Retrieval Methods}
-    C -->|Dense| D[FAISS Index]
-    C -->|Sparse| E[BM25 Index]
-    D --> F[Top-K Dense Results]
-    E --> G[Top-K Sparse Results]
-    F --> H[Reciprocal Rank Fusion]
-    G --> H
-    H --> I[Top-5 Fused Chunks]
-    I --> J[Context Construction]
-    J --> K[LLM (Flan-T5)]
-    K --> L[Final Answer]
-```
+![Hybrid RAG System Architecture](architecture_diagram.png)
 
 ### Components:
 1.  **Dense Retrieval:** Uses `sentence-transformers/all-MiniLM-L6-v2` to generate 384-dimensional embeddings. Indexed using FAISS (FlatIP) for fast cosine similarity search.Captures semantic meaning.
