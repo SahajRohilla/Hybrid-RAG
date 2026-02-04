@@ -15,15 +15,8 @@ A hybrid RAG system that combines **Dense Retrieval** (Sentence Transformers + F
 
 ### 1. Prerequisites
 - Python 3.8 or higher.
-- Git.
 
-### 2. Clone the Repository
-```bash
-git clone <repository-url>
-cd Hybrid-RAG
-```
-
-### 3. Install Dependencies
+### 2. Install Dependencies
 Install the required Python packages using pip:
 ```bash
 pip install -r requirements.txt
